@@ -7,10 +7,10 @@
 Summary:	Desktop notifications library
 Name:		libnotify
 Version:	0.8.9
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Libraries
-Url:		https://www.galago-project.org/
+Url:		https://gnome.pages.gitlab.gnome.org/libnotify/
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{name}-%{version}.tar.xz
 BuildRequires:	meson
 BuildRequires:	ninja
